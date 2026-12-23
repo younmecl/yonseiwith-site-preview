@@ -85,3 +85,7 @@ body.has-tb .article.cl h2{scroll-margin-top:150px}
 /* mobile header: keep language button visible */
 .hd .lang,.hd .lang-btn{flex-shrink:0}
 @media (max-width:900px){.hd .lang-btn{min-width:58px;justify-content:center}.hd .logo{flex-shrink:1;min-width:0}.hd .logo img.lm{height:30px;width:auto;max-width:150px;object-fit:contain}}
+
+/* ja/zh header fit (v7) */
+body.lang-ja .hd .logo,body.lang-zh .hd .logo{flex-shrink:0}
+@media (max-width:1180px){body.lang-ja .gnb,body.lang-zh .gnb{gap:12px;font-size:13px}body.lang-ja .logo img{width:200px;height:auto}}
