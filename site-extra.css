@@ -81,3 +81,7 @@ body.has-tb .ctabs{top:122px}
 body.has-tb .q-note{top:136px}
 body.has-tb .article.cl h2{scroll-margin-top:150px}
 @media (max-width:900px){body.has-tb.tb-off .hd{top:34px}body.has-tb .ctabs{top:98px}body.has-tb .q-note{top:110px}}
+
+/* mobile header: keep language button visible */
+.hd .lang,.hd .lang-btn{flex-shrink:0}
+@media (max-width:900px){.hd .lang-btn{min-width:58px;justify-content:center}.hd .logo{flex-shrink:1;min-width:0}.hd .logo img.lm{height:30px;width:auto;max-width:150px;object-fit:contain}}
