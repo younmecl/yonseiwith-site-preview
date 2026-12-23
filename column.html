@@ -8,9 +8,9 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=20261223v4">
-<script src="i18n.js?v=20261223v4"></script>
-<link rel="stylesheet" href="site-extra.css?v=20261223v4">
+<link rel="stylesheet" href="css/site.css?v=20261223v7">
+<script src="i18n.js?v=20261223v7"></script>
+<link rel="stylesheet" href="site-extra.css?v=20261223v7">
 </head>
 <body class="has-tb">
 <a class="tb" href="https://www.yswith1.com" target="_blank" rel="noopener" aria-label="연세위드신경과 공식 홈페이지 바로가기"><span class="tb-k">Official Site</span><span class="tb-sep"></span><span class="tb-t"><b>연세위드신경과</b> 공식 홈페이지 바로가기</span><span class="tb-ar">→</span><span class="tb-u">yswith1.com</span></a>
@@ -55,4 +55,4 @@
 const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }),{threshold:.08});
 document.querySelectorAll('.rv').forEach((el,i)=>{ el.style.transitionDelay=(i%3)*0.08+'s'; io.observe(el); });
 const tb=document.getElementById('tabs'); if(tb) tb.addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; [...tb.children].forEach(x=>x.classList.toggle('on',x===b)); const f=b.dataset.f; document.querySelectorAll('[data-c]').forEach(d=>d.classList.toggle('hide', f!=='all' && d.dataset.c!==f)); });
-</script><script src="search.js?v=20261223v4"></script></body></html>
+</script><script src="search.js?v=20261223v7"></script></body></html>
